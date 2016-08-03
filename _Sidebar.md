@@ -1,6 +1,5 @@
-[[Home]]
-<hr>
-[[Beginners' Guide]]
+## [[Home]]
+## [[Beginners' Guide]]
 
 * [[Command Line Basics]]
 * [[Asymmetric Encryption Basics]]
