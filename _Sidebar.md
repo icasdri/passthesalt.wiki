@@ -2,6 +2,6 @@
 
 [[Beginners' Guide]]
 
-    * [[Command Line Basics]]
-    * [[Asymmetric Encryption Basics]]
-    * [[passthesalt Basics]]
+* [[Command Line Basics]]
+* [[Asymmetric Encryption Basics]]
+* [[passthesalt Basics]]
